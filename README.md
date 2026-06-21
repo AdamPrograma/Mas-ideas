@@ -1,2 +1,2 @@
-# Mas-ideas
-Proyectos variados sobre diferentes cosas, desed videojuegos, calculadoras entre diferentes proyectos dinamicos e interesantes
+# Learning Projects
+Portfolio of coding projects built while studying Python, software development, algorithms and computer science fundamentals.
